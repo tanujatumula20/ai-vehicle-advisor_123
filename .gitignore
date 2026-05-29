@@ -1,0 +1,33 @@
+# ── Node / Frontend ──────────────────────────────────────────
+node_modules/
+dist/
+.cache/
+.parcel-cache/
+frontend/.env
+
+# ── Java / Maven ─────────────────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/
+backend/.env
+
+# ── IDE ───────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Environment ───────────────────────────────────────────────
+.env
+.env.local
+.env.production
